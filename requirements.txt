@@ -1,0 +1,29 @@
+# 1. Scraping & Data Handling
+google-play-scraper
+pandas
+numpy
+
+# 2. Exploratory Data Analysis (EDA) & Visualisasi
+matplotlib
+seaborn
+wordcloud
+
+# 3. Preprocessing (Tokenisasi, Stopwords, Lemmatization)
+nltk
+
+# 4. Text Representation (TF-IDF & Word2Vec)
+scikit-learn
+gensim
+
+# 5. & 6. Machine Learning & Evaluasi
+# scikit-learn (Sudah ada di atas)
+
+# 7. Imbalance Data Handling (SMOTE, dll.)
+imbalanced-learn
+
+# 8. Lingkungan Kerja (Notebook)
+jupyter
+notebook
+
+# Utility (Opsional, untuk progress bar)
+tqdm
